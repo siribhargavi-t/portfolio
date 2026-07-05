@@ -25,7 +25,7 @@ const Timeline = ({ theme }) => {
             Academic & <span className="text-orange-500 glow-text-purple">Experience Journey</span>
           </h2>
           <p className="text-slate-500 dark:text-slate-400 font-sans">
-            Aspiring developer academic timelines, web development internships, and virtual simulations.
+            My academic milestones, training experiences, and virtual software engineering simulations.
           </p>
         </div>
 

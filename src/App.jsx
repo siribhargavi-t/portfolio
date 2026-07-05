@@ -112,9 +112,7 @@ function App() {
 
           {/* Copyright details */}
           <div className="flex flex-col items-center text-center gap-1.5">
-            <div className="font-display font-extrabold text-sm text-slate-800 dark:text-white tracking-widest uppercase">
-              SIRI BHARGAVI <span className="text-orange-500">© 2026</span>
-            </div>
+
             <div className="text-[11px] text-slate-500 font-sans flex items-center gap-1">
               Crafted with <Heart className="w-3 h-3 text-orange-500 fill-orange-500 animate-pulse" /> using React, Tailwind v4 & Framer Motion
             </div>

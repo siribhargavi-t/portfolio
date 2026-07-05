@@ -12,8 +12,8 @@ const Resume = ({ theme }) => {
     setTimeout(() => {
       setDownloading(false);
       const downloadAnchor = document.createElement('a');
-      downloadAnchor.setAttribute("href", "/Siri_Bhargavi_Resume.pdf");
-      downloadAnchor.setAttribute("download", "Siri_Bhargavi_Resume.pdf");
+      downloadAnchor.setAttribute("href", "/Siribhargavi_resume.pdf");
+      downloadAnchor.setAttribute("download", "Siribhargavi_resume.pdf");
       document.body.appendChild(downloadAnchor);
       downloadAnchor.click();
       downloadAnchor.remove();
@@ -53,7 +53,7 @@ const Resume = ({ theme }) => {
         </div>
 
         {/* Live Metrics Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 max-w-2xl mx-auto gap-6 mb-16">
           {profileData.stats.map((stat, idx) => (
             <motion.div
               key={stat.label}

@@ -1,5 +1,5 @@
 export const profileData = {
-  name: "Siri Bhargavi",
+  name: "T.Siribhargavi",
   title: "Full Stack Web Developer & CS Undergraduate",
   taglines: [
     "Full Stack MERN Architect",
@@ -7,11 +7,10 @@ export const profileData = {
     "Web Application Developer",
     "Interactive UI/UX Designer"
   ],
-  bio: "Passionate Computer Science student and aspiring Web Developer. I specialize in engineering high-performance web systems using MongoDB, Express.js, React, and Node.js. Dedicated to combining solid Computer Science fundamentals with premium frontend aesthetics and optimized backend architectures.",
+  bio: "Computer Science undergraduate passionate about Full-Stack Web Development and problem-solving. I build modern web applications using the MERN stack and enjoy turning ideas into responsive, user-friendly, and scalable solutions while continuously strengthening my Computer Science fundamentals.",
   stats: [
-    { label: "LeetCode Solved", value: "70+", icon: "code" },
-    { label: "GitHub Commits", value: "90+", icon: "git-commit" },
-    { label: "Projects Completed", value: "5+", icon: "briefcase" }
+    { label: "LeetCode Solved", value: "140+", icon: "code" },
+    { label: "GeeksforGeeks Solved", value: "25+", icon: "award" }
   ],
   skills: [
     {
@@ -19,7 +18,7 @@ export const profileData = {
       items: [
         { name: "HTML", level: 95 },
         { name: "CSS", level: 95 },
-        { name: "JavaScript (JS)", level: 85 },
+        { name: "JavaScript (JS)", level: 70 },
         { name: "React", level: 40 }
       ]
     },
@@ -34,7 +33,6 @@ export const profileData = {
       category: "Databases & Caching",
       items: [
         { name: "MongoDB", level: 40 },
-        { name: "Mongoose ODM", level: 30 },
         { name: "SQL Database", level: 80 }
       ]
     },
@@ -50,6 +48,20 @@ export const profileData = {
   ],
   projects: [
     {
+      id: "placify",
+      title: "Placify",
+      subtitle: "Campus Placement & Recruitment Portal",
+      category: "MERN Stack",
+      tags: ["React", "Node.js", "Express", "MongoDB", "JWT Auth", "Role-Based Access", "Nodemailer"],
+      image: "placify_mockup",
+      summary: "A full-stack MERN-based Campus Recruitment & Placement Management Platform that streamlines the placement process by connecting students, Training & Placement Officers (TPOs), and administrators.",
+      description: "Placify is a full-stack MERN-based Campus Recruitment & Placement Management Platform that streamlines the placement process by connecting students, Training & Placement Officers (TPOs), and administrators. It features secure JWT authentication, role-based access control, placement drive management, eligibility checks, application tracking, email notifications, and analytics through an intuitive dashboard.",
+      links: {
+        github: "https://github.com/siribhargavi-t/Placify.git",
+        live: "https://placify-f81j.onrender.com"
+      }
+    },
+    {
       id: "attendancemanagement",
       title: "Attendance Management System",
       subtitle: "MERN-based Digital Attendance & Cohort Tracker",
@@ -58,20 +70,9 @@ export const profileData = {
       image: "attendance_mockup",
       summary: "A full-stack Attendance Management System using the MERN stack for efficient student cohort management, secure logins, and automated attendance logs.",
       description: "Developed a full-stack Attendance Management System using the MERN stack for efficient attendance tracking. It supports seamless admin and teacher controls, secure JWT-based endpoint validations, database updates, and comprehensive daily and monthly PDF/CSV report generation.",
-      architecture: {
-        frontend: "React.js with contextual cohort dashboards, responsive form tables, state-driven calendars, and seamless REST API integrations.",
-        backend: "Node.js and Express.js implementing secure JSON Web Token (JWT) routing, password hashing, and visual dataset parsing logic.",
-        database: "MongoDB with specific index locks on Student and Log collections to support real-time attendance recordings and report updates.",
-        features: [
-          "Developed a full-stack Attendance Management System using the MERN stack for efficient attendance tracking.",
-          "Implemented student management, attendance recording, and secure authentication functionalities.",
-          "Generated automated daily and monthly attendance reports with real-time database updates.",
-          "Built a responsive and user-friendly interface with seamless frontend-backend integration."
-        ]
-      },
       links: {
-        github: "https://github.com/siribhargavi-t/attendance-system",
-        live: "https://attendance-system.vercel.app"
+        github: "https://github.com/siribhargavi-t/attendance-system.git",
+        live: "https://attendance-system-270ey8xo0-siribhargavi-ts-projects.vercel.app"
       }
     },
     {
@@ -83,46 +84,8 @@ export const profileData = {
       image: "simon_mockup",
       summary: "An interactive pattern-matching game testing cognitive memory sequences with dynamic styling and custom auditory signals.",
       description: "Developed an interactive Simon Game implementing sequence memory logic and dynamic gameplay. Utilizing pure client-side event tracking, the application plays distinct sounds and animations in response to sequence progression and button activations.",
-      architecture: {
-        frontend: "HTML5 structural elements styled with custom vanilla CSS3 animations representing color flashes, state transitions, and responsive grid centering.",
-        backend: "Pure JavaScript DOM event-listeners, queue data structure memory arrays, timing loops, and HTML5 Audio interface components.",
-        database: "Local Storage memory allocations caching all-time session record high-scores to incentivize recurring user play.",
-        features: [
-          "Developed an interactive Simon Game implementing sequence memory logic and dynamic gameplay.",
-          "Used JavaScript event handling, DOM manipulation, and sound effects for real-time user interaction.",
-          "Designed a responsive UI with animations and increasing difficulty levels for enhanced user experience."
-        ]
-      },
       links: {
-        github: "https://github.com/siribhargavi-t/simon-game",
-        live: "https://simon-game.vercel.app"
-      }
-    },
-    {
-      id: "todolist",
-      title: "To-Do List",
-      subtitle: "Interactive Task Tracker with Confetti Sparkles",
-      category: "Frontend",
-      tags: ["HTML", "CSS", "JavaScript", "Local Storage", "Canvas Confetti", "Responsive Design"],
-      image: "todo_mockup",
-      summary: "A simple and interactive To-Do List web application built with HTML, CSS, and JavaScript featuring progress tracking and confetti animations.",
-      description: "A simple and interactive To-Do List web application built with HTML, CSS, and JavaScript. This app allows users to add, edit, and delete tasks dynamically, track their progress in real-time with an interactive progress bar, and store tasks persistently in the browser's local storage. It also includes satisfying confetti animations to celebrate task completions.",
-      architecture: {
-        frontend: "Responsive HTML5 layouts, modern CSS3 animations, and progress bar coordinate bindings.",
-        backend: "Pure JavaScript client-side controls managing DOM creation, task lifecycle nodes, and progress indicators.",
-        database: "Persistent Local Storage caching tasks array data structures to preserve lists across browser sessions.",
-        features: [
-          "Add, edit, and delete tasks dynamically",
-          "Mark tasks as complete with a checkbox",
-          "Progress bar updates based on task completion",
-          "Confetti animation when all tasks are completed",
-          "Persistent storage using Local Storage",
-          "Responsive design for desktop and mobile"
-        ]
-      },
-      links: {
-        github: "https://github.com/siribhargavi-t/todo-list",
-        live: "https://todo-list.vercel.app"
+        github: "https://github.com/siribhargavi-t/simon-game.git"
       }
     }
   ],
